@@ -1,6 +1,14 @@
 ## Kids Credit
 
-* [Learning-Resource](https://github.com/kidspring/CommunityCurrency/wiki/Learning-Resource)
+### Learning Resource
+* How community currencies could help rebalance our economy 
+  * http://t.cn/RB4HtYM
+
+* 自己的貨幣自己印
+  * http://t.cn/RB4HTkl
+
+* Community Currencies Tutorial
+  * http://t.cn/RB4QtC4
 
 ### Presentation
 * KidCredit
