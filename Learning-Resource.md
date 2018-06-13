@@ -5,3 +5,4 @@
 
 * [Community Currencies Tutorial](http://t.cn/RB4QtC4)
   * [中譯:社區貨幣教學](https://hackmd.io/s/S1ldj30eX)
+  * 補充: [Bitcoin vs Community Currency - Matthew Slater (youtube)](https://www.youtube.com/watch?v=BVjYpux_luw)
