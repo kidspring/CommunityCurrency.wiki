@@ -1,4 +1,4 @@
-# Welcome to the Community Currencies wiki!
+# 共學幣共筆
 <img src="https://github.com/kidspring/CommunityCurrency/blob/master/kids%20credit.jpg">
 
 #### Presentation
