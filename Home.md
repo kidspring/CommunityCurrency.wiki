@@ -15,8 +15,6 @@
   * [中譯:社區貨幣教學](https://hackmd.io/s/S1ldj30eX)
   * 補充: [Bitcoin vs Community Currency - Matthew Slater (youtube)](https://www.youtube.com/watch?v=BVjYpux_luw)
 
-* [美幣](http://www.beauty.io/zh-hk/)
-
 #### Presentation
 * [PR in English of Kids Credit](https://docs.google.com/presentation/d/1YHbT1TrxctJYOIHlYPUNMp71BvDDXyXaTt5JW7TvH20/edit#slide=id.p1)
 
