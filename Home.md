@@ -3,7 +3,7 @@
 #### Training
 * [社區貨幣](http://t.cn/RD2I4KN)
 * [基於區塊鏈的共學幣](https://ppt.cc/fggABx)
-* [Business](http://t.cn/RD2ptzP)
+* [Business model](http://t.cn/RD2ptzP)
 
 #### Learning Resource
 * [自己的貨幣自己印](http://t.cn/RB4HTkl)
